@@ -1,0 +1,25 @@
+[
+  {
+    "Name": "Implement AI-ready Modernization with Azure Catalyst - Day 1",
+    "Language": "English",
+    "BaseURL": "https://github.com/manojgowda-spektra/azure-catalyst-day1-guide",
+    "Files": [
+      {
+        "RawFilePath": "https://docs-api.cloudlabs.ai/repos/raw.githubusercontent.com/manojgowda-spektra/azure-catalyst-day1-guide/refs/heads/main/getting-started-page/Getting-started-Day1.md",
+        "Order": 1
+      },
+      {
+        "RawFilePath": "https://docs-api.cloudlabs.ai/repos/raw.githubusercontent.com/manojgowda-spektra/azure-catalyst-day1-guide/refs/heads/main/Labguides/Lab%201/Lab_1.md",
+        "Order": 2
+      },
+      {
+        "RawFilePath": "https://docs-api.cloudlabs.ai/repos/raw.githubusercontent.com/manojgowda-spektra/azure-catalyst-day1-guide/refs/heads/main/Labguides/Lab%202/Lab_2.md",
+        "Order": 3
+      },
+      {
+        "RawFilePath": "https://docs-api.cloudlabs.ai/repos/raw.githubusercontent.com/manojgowda-spektra/azure-catalyst-day1-guide/refs/heads/main/Labguides/Lab%203/Lab_3.md",
+        "Order": 4
+      }
+    ]
+  }
+]
